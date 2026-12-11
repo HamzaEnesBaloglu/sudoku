@@ -1,0 +1,12 @@
+node_modules/
+desktop/app/
+desktop/dist/
+desktop/release/
+android/assets/
+android/build/
+*.apk
+*.idsig
+*.jks
+*.keystore
+.DS_Store
+Thumbs.db

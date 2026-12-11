@@ -1,0 +1,28 @@
+{
+  "name": "sudoku-desktop",
+  "productName": "Sudoku",
+  "version": "1.0.0",
+  "description": "Sudoku for Windows, macOS and Linux",
+  "author": "Haneba Studio",
+  "private": true,
+  "main": "main.js",
+  "desktop": {
+    "title": "Sudoku",
+    "appId": "com.hanebastudio.sudoku",
+    "company": "Haneba Studio",
+    "copyright": "© 2026 Haneba Studio"
+  },
+  "scripts": {
+    "start": "node scripts/copy-web.mjs && electron .",
+    "dist": "node scripts/dist.mjs",
+    "dist:win": "node scripts/dist.mjs win",
+    "dist:mac": "node scripts/dist.mjs mac",
+    "dist:linux": "node scripts/dist.mjs linux"
+  },
+  "devDependencies": {
+    "@electron/packager": "18.3.6",
+    "electron": "33.2.1",
+    "pe-library": "1.0.1",
+    "resedit": "2.0.3"
+  }
+}
